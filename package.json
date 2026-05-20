@@ -9,12 +9,16 @@
   "dependencies": {
     "@ffmpeg/core": "^0.11.0",
     "@ffmpeg/ffmpeg": "^0.11.6",
+    "@mendable/firecrawl-js": "^4.24.2",
     "@vercel/analytics": "^0.1.6",
     "antd": "^4.20.7",
+    "axios": "^1.16.1",
+    "cheerio": "^1.2.0",
     "file-type": "^17.1.2",
     "jszip": "^3.10.1",
     "next": "12.1.4",
     "numerify": "^1.2.9",
+    "puppeteer": "^25.0.4",
     "query-string": "^8.1.0",
     "react": "18.0.0",
     "react-dom": "18.0.0"
